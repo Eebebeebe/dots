@@ -137,6 +137,32 @@ StyledRect {
                     }
                 }
                 DelegateChoice {
+                    roleValue: "weather"
+                    delegate: EntryWrapper {
+                        // Compact weather: condition icon over the temperature, details in the weather popout
+                        Column {
+                            spacing: 0
+
+                            MaterialIcon {
+                                anchors.horizontalCenter: parent.horizontalCenter
+                                animate: true
+                                text: Weather.icon
+                                color: root.colour
+                                fontStyle: root.slim ? Tokens.font.icon.small : Tokens.font.icon.medium
+                                fill: 1
+                            }
+
+                            StyledText {
+                                anchors.horizontalCenter: parent.horizontalCenter
+                                animate: true
+                                text: Weather.formatTemp(Weather.cc?.tempC, true)
+                                color: root.colour
+                                font: root.slim ? Tokens.font.mono.small : Tokens.font.mono.medium
+                            }
+                        }
+                    }
+                }
+                DelegateChoice {
                     roleValue: "battery"
                     delegate: EntryWrapper {
                         BatteryStatus {
