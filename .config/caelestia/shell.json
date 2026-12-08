@@ -112,6 +112,7 @@
   },
   "services": {
     "clockFormat": "TwelveHour",
+    "weatherLocation": "49.483,8.533",
     "weatherUnits": "Celsius"
   },
   "sidebar": {

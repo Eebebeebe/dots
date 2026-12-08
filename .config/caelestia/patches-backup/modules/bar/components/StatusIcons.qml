@@ -141,7 +141,7 @@ StyledRect {
                     delegate: EntryWrapper {
                         // Compact weather: condition icon over the temperature, details in the weather popout
                         Column {
-                            spacing: 0
+                            spacing: Tokens.spacing.extraSmall
 
                             MaterialIcon {
                                 anchors.horizontalCenter: parent.horizontalCenter
